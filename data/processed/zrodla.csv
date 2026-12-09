@@ -1,0 +1,4 @@
+zrodlo,co_bierzemy,adres,ile_tekstow,licencja_lub_regulamin
+deadlockapi,historie meczy z listopada 2026,https://deadlock-api.com/analytics/heroes?min_rank=0&pd-picker-tab=custom&date_range=2026-10-31T23:00:00.000Z_2026-11-30T22:59:59.999Z&match_mode=ranked,unranked,oa
+deadlockapi,historie meczy z października 2026,https://deadlock-api.com/analytics/heroes?min_rank=0&match_mode=ranked,unranked&pd-picker-tab=custom&date_range=2026-09-30T22:00:00.000Z_2026-10-31T22:59:59.999Z,unranked,oa
+deadlockapi,historie meczy z września 2026,https://deadlock-api.com/analytics/heroes?min_rank=0&match_mode=ranked,unranked&pd-picker-tab=custom&date_range=2026-08-31T22:00:00.000Z_2026-09-30T21:59:59.999Z,oa
