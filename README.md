@@ -1,4 +1,4 @@
-# [Tytuł projektu]
+# Deadlock
 
 **Zespół:** Sky Brodecka, Franciszek Michalski
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
@@ -50,9 +50,8 @@ meta pojedynczej postaci
 | evidence_quote | dosłowny cytat | fragment, na którym model oparł decyzję |
 
 ### 6. Walidacja
-*Ile tekstów sprawdzę ręcznie?*
+100
 
-[Np. losowa próba 50 tekstów kodowana ręcznie bez patrzenia na wynik modelu; procent zgodności i kappa Cohena.]
 
 ### 7. Wizualizacja
 *Jaki wykres odpowie na pytanie?*
