@@ -1,8 +1,8 @@
 # [Tytuł projektu]
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** Sky Brodecka, Franciszek Michalski
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
+**Strona projektu:** https://github.com/FmichalskiAGH/szablon-projektu
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
@@ -18,27 +18,28 @@ Wypełniajcie kartę na bieżąco. Pola 1–4 przygotowujecie na start, resztę 
 ### 1. Zjawisko i pytanie badawcze
 *O co pytam?*
 
-[Wpisz jedno główne pytanie badawcze i jedno lub dwa pytania pomocnicze.]
+Jak wraz z rozwojem gry zmienia się meta?
+Jak na metę wpływają nowe postaci?
+Jak aktualizacje zmieniają grę?
 
 ### 2. Pojęcie lub teoria
 *Co oświetli wynik?*
 
-[Np. horyzont oczekiwań, wspólnoty interpretacyjne, kapitał kulturowy, ramowanie, teoria adaptacji.]
+Krytyczna analiza dyskursu
 
 ### 3. Źródło tekstów
-*Skąd, ile i czy wolno pobrać?*
+https://deadlock-api.com
 
 Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źródła](prompts/karta_zrodla_szablon.md) do sprawdzenia. Jak pobrać: [przepisy](docs/przepisy/README.md) (plik, API, YouTube, scraping).
 
 | Źródło | Co z niego bierzemy | Ile tekstów | Regulamin / prawo sprawdzone? |
-|---|---|---|---|
-| [np. Wolne Lektury] | [tekst powieści] | [1] | [tak, domena publiczna] |
-| | | | |
+
+|https://deadlock-api.com|trendy postaci|47/39/76/99|open access license|
 
 ### 4. Jednostka analizy
-*Cały tekst czy fragment?*
+meta pojedynczej postaci
 
-[Np. scena, rozdział, akapit, komentarz, recenzja.]
+
 
 ### 5. Karta kodowa
 *Pola, kategorie, definicje.*
@@ -56,21 +57,21 @@ Rozpoznanie źródła: w Czacie Copilota polecenie `/zrodlo`, potem [karta źró
 ### 7. Wizualizacja
 *Jaki wykres odpowie na pytanie?*
 
-[Jeden wykres, jedno pytanie.]
+Jedna oś czasu, jeden wykres na aktualizację, wszystkie postaci.
 
 ### 8. Analiza i porównania
 *Z czym porównam? Co policzę zwykłym liczeniem słów?*
 
-[Np. epoki, wersje, postaci; Korpusomat.]
+win rate, pick rate
 
 ### 9. Etyka i prawo
 *Dane osobowe, prawa autorskie, wybór modelu.*
 
-[Np. pseudonimizacja nicków, krótkie cytaty na stronie, surowe dane poza repozytorium.]
+nie ma nicków, open access, gemini
 
 ### 10. Czego ten projekt nie powie?
 
-[Granice: kogo nie obejmują dane, czego nie widzi metoda.]
+nic o przedmiotach
 
 ---
 
